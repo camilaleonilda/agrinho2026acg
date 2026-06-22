@@ -1,0 +1,108 @@
+ <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Agrinho 2026</h1>
+    <p>Conectando o campo, a cidade e a sustentabilidade</p>
+</header>
+
+<nav>
+    <button onclick="mostrar('inicio')">Início</button>
+    <button onclick="mostrar('campo')">Campo</button>
+    <button onclick="mostrar('cidade')">Cidade</button>
+    <button onclick="mostrar('quiz')">Quiz</button>
+</nav>
+
+<!-- INÍCIO -->
+<section id="inicio" class="ativo">
+    <div class="card">
+        <h2>O que é o Agrinho?</h2>
+        <p>
+            O Agrinho é um programa educacional que promove a conscientização ambiental,
+            cidadania e sustentabilidade, aproximando o campo da cidade.
+        </p>
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="natureza">
+    </div>
+
+    <div class="card">
+        <h2>Tema 2026</h2>
+        <p>
+            Em 2026, o foco é a sustentabilidade e o uso consciente dos recursos naturais,
+            garantindo um futuro melhor.
+        </p>
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="natureza sustentável">
+    </div>
+</section>
+
+<!-- CAMPO -->
+<section id="campo">
+    <div class="card">
+        <h2>🌾 O Campo</h2>
+        <p>
+            O campo é responsável pela produção de alimentos e preservação ambiental.
+        </p>
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30" alt="campo agricultura">
+    </div>
+
+    <div class="card">
+        <p>
+            A agricultura sustentável ajuda a preservar o solo, a água e o meio ambiente.
+        </p>
+    </div>
+</section>
+
+<!-- CIDADE -->
+<section id="cidade">
+    <div class="card">
+        <h2>🏙️ A Cidade</h2>
+        <p>
+            A cidade depende do campo para alimentos e recursos naturais.
+        </p>
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" alt="cidade grande">
+    </div>
+
+    <div class="card">
+        <p>
+            Já o campo depende da cidade para tecnologia e desenvolvimento.
+        </p>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+    <div class="card">
+        <h2>🧠 Quiz Agrinho 2026</h2>
+
+        <p>1. O Agrinho incentiva:</p>
+        <input type="radio" name="q1" value="errado"> Apenas jogos<br>
+        <input type="radio" name="q1" value="certo"> Educação e sustentabilidade<br>
+        <input type="radio" name="q1" value="errado"> Moda
+
+        <p>2. O campo é importante porque:</p>
+        <input type="radio" name="q2" value="certo"> Produz alimentos<br>
+        <input type="radio" name="q2" value="errado"> Só lazer<br>
+        <input type="radio" name="q2" value="errado"> Não tem função
+
+        <p>3. Campo e cidade:</p>
+        <input type="radio" name="q3" value="certo"> São interdependentes<br>
+        <input type="radio" name="q3" value="errado"> Não se conectam<br>
+        <input type="radio" name="q3" value="errado"> São iguais
+
+        <br><br>
+        <button onclick="corrigirQuiz()">Ver resultado</button>
+
+        <div id="resultado"></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
